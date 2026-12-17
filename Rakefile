@@ -14,6 +14,9 @@ task :test => :build do
     _site/herenotes/privacy/index.html
     _site/support/index.html
     _site/support/thanks/index.html
+    _site/projects/wubbler/index.html
+    _site/projects/wubbler/quickstart/index.html
+    _site/wubbler/quickstart/index.html
   ]
   required.each do |path|
     abort "missing #{path}" unless File.exist?(path)
@@ -50,6 +53,33 @@ task :test => :build do
   end
   if File.read('_site/sitemap.xml').include?('/support/thanks/')
     abort 'support thanks page was added to the sitemap'
+  end
+
+  sitemap = File.read('_site/sitemap.xml')
+  unless sitemap.include?('/projects/wubbler/') &&
+         sitemap.include?('/projects/wubbler/quickstart/')
+    abort 'sitemap is missing a Wubbler URL'
+  end
+  if sitemap.include?('https://www.boutlabs.com/wubbler/quickstart/')
+    abort 'Wubbler quickstart redirect was added to the sitemap'
+  end
+
+  quickstart = File.read('_site/projects/wubbler/quickstart/index.html')
+  unless quickstart.include?('Wubbler 1.0.0 VST3')
+    abort 'quickstart is missing the Windows uninstall display name'
+  end
+
+  redirect = File.read('_site/wubbler/quickstart/index.html')
+  unless redirect.include?('/projects/wubbler/quickstart/')
+    abort 'Wubbler quickstart redirect does not point at the project quickstart'
+  end
+  unless redirect.include?('noindex')
+    abort 'Wubbler quickstart redirect is missing noindex'
+  end
+
+  support = File.read('_site/support/index.html')
+  unless support.include?('value="Wubbler"') && support.include?('data-product="wubbler"')
+    abort 'support form is missing Wubbler'
   end
 
   # html-proofer 5.x option keys (renamed from 3.x):
