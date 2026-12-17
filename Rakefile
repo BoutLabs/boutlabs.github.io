@@ -17,6 +17,8 @@ task :test => :build do
     _site/projects/wubbler/index.html
     _site/projects/wubbler/quickstart/index.html
     _site/wubbler/quickstart/index.html
+    _site/terms/index.html
+    _site/refunds/index.html
   ]
   required.each do |path|
     abort "missing #{path}" unless File.exist?(path)
@@ -48,8 +50,10 @@ task :test => :build do
 
   unless File.read('_site/sitemap.xml').include?('/privacy/') &&
          File.read('_site/sitemap.xml').include?('/herenotes/privacy/') &&
-         File.read('_site/sitemap.xml').include?('/support/')
-    abort 'sitemap is missing a privacy or support URL'
+         File.read('_site/sitemap.xml').include?('/support/') &&
+         File.read('_site/sitemap.xml').include?('/terms/') &&
+         File.read('_site/sitemap.xml').include?('/refunds/')
+    abort 'sitemap is missing a privacy, support, terms, or refunds URL'
   end
   if File.read('_site/sitemap.xml').include?('/support/thanks/')
     abort 'support thanks page was added to the sitemap'
@@ -80,6 +84,51 @@ task :test => :build do
   support = File.read('_site/support/index.html')
   unless support.include?('value="Wubbler"') && support.include?('data-product="wubbler"')
     abort 'support form is missing Wubbler'
+  end
+
+  wubbler = File.read('_site/projects/wubbler/index.html')
+  [
+    '$19.99',
+    'Checkout opening with v1.0 release',
+    '/terms/',
+    '/refunds/',
+    '/privacy/',
+    '/projects/wubbler/quickstart/',
+    '/support/?product=wubbler',
+    'One-time purchase'
+  ].each do |needle|
+    abort "wubbler page is missing #{needle}" unless wubbler.include?(needle)
+  end
+  if wubbler.match?(/Greystar|jcurry@boutlabs\.com/)
+    abort 'wubbler page includes a name or address that does not belong there'
+  end
+
+  %w[terms refunds].each do |slug|
+    html = File.read("_site/#{slug}/index.html")
+    [
+      'Bout Labs, LLC',
+      'Tampa',
+      'Florida',
+      'Paddle',
+      'Checkout Buyer Terms',
+      '/support/'
+    ].each do |needle|
+      abort "#{slug} page is missing #{needle}" unless html.include?(needle)
+    end
+  end
+  refunds = File.read('_site/refunds/index.html')
+  abort 'refunds page is missing the 14-day window' unless refunds.include?('14 days')
+  terms = File.read('_site/terms/index.html')
+  abort 'terms page is missing the EULA' unless terms.include?('End User License Agreement')
+
+  privacy = File.read('_site/privacy/index.html')
+  unless privacy.include?('Merchant of Record') && privacy.include?('payment card number')
+    abort 'privacy page is missing the Paddle purchase note'
+  end
+
+  home = File.read('_site/index.html')
+  %w[/privacy/ /terms/ /refunds/ /support/].each do |href|
+    abort "footer is missing #{href}" unless home.include?(href)
   end
 
   # html-proofer 5.x option keys (renamed from 3.x):

@@ -4,7 +4,8 @@ title: Privacy Policy
 permalink: /privacy/
 description: >-
   How Bout Labs handles personal information on boutlabs.com: the contact
-  and support forms, Cloudflare Web Analytics, Adobe Fonts, and hosting.
+  and support forms, Cloudflare Web Analytics, Adobe Fonts, hosting, and
+  software checkout processed by Paddle.
 ---
 
 # Bout Labs Privacy Policy
@@ -13,7 +14,7 @@ description: >-
 
 ## About this page
 
-This page explains how Bout Labs, LLC handles personal information when you visit **boutlabs.com**, contact us, or ask for support through it. App privacy pages use the same standard terms, at the bottom of this page.
+This page explains how Bout Labs, LLC handles personal information when you visit **boutlabs.com**, contact us, ask for support, or buy software through checkout linked from it. App privacy pages use the same standard terms, at the bottom of this page.
 
 **How to reach us:** use the [support form](/support/) or the [contact form](/contact-us/), or email **privacy@boutlabs.com**.
 
@@ -23,7 +24,7 @@ This page explains how Bout Labs, LLC handles personal information when you visi
 ## boutlabs.com: what we collect and why
 
 ### Summary
-When you browse boutlabs.com, we measure traffic with **Cloudflare Web Analytics**, a cookie-free tool that doesn't track individual people. If you send us an inquiry or a support request through our forms, we receive what you type and store it in our CRM so we can reply. We don't sell your information, we don't run advertising on this site, and our site sets no cookies of its own.
+When you browse boutlabs.com, we measure traffic with **Cloudflare Web Analytics**, a cookie-free tool that doesn't track individual people. If you send us an inquiry or a support request through our forms, we receive what you type and store it in our CRM so we can reply. If you buy software, **Paddle** processes the payment as Merchant of Record. We don't store your payment card number. We don't sell your information, we don't run advertising on this site, and our site sets no cookies of its own.
 
 ### 1. The contact form (`/contact-us/`)
 If you submit the inquiry form we receive: your **name**, **email**, **organization**, **job title**, **website**, **team size**, **timeline**, **what you're interested in**, **how you heard about us**, and **your message**. Fields you leave blank aren't sent.
@@ -63,6 +64,12 @@ DNS for boutlabs.com is hosted at Cloudflare. Pages on **www.boutlabs.com** are 
 ### 6. Email
 If you email privacy@boutlabs.com we receive your address and message. Our email runs on Google Workspace. Retention is in section 6 of the standard terms below.
 
+### 7. Software purchases (Paddle)
+
+If you buy Bout Labs software, including Wubbler, from checkout linked on this site, **Paddle** is the Merchant of Record. Paddle processes the payment, tax, and your receipt. **Bout Labs does not receive or store your payment card number.** The checkout runs on Paddle. We do not put a card form on boutlabs.com.
+
+How Paddle handles payment information is in [Paddle's privacy notice](https://www.paddle.com/legal/privacy). To ask about an order, use the receipt Paddle sends or our [support form](/support/).
+
 ## Cookies, consent, and your choices on boutlabs.com
 
 **boutlabs.com does not set any cookies or use browser storage for analytics or advertising.** We therefore do not show a cookie banner.
@@ -87,6 +94,7 @@ If you email privacy@boutlabs.com we receive your address and message. Our email
 | Identifiers | name, email, IP address | You; your browser | Replying to you; delivering the site; fonts | Capsule (CRM), Cloudflare (Web Analytics; IP discarded per Cloudflare), Cloudflare (bare-domain redirect), Adobe (fonts), GitHub (hosting) | No |
 | Professional/commercial info | organization, job title, team size, timeline | You | Replying to you | Capsule | No |
 | Customer-support content | product, subject, message | You | Providing support | Capsule | No |
+| Payment information | card number and similar payment details entered at software checkout | You, entered in Paddle Checkout | Paddle processes the purchase as Merchant of Record | Paddle. Bout Labs does not receive the card number. | No |
 | Internet/network activity | pages viewed, referrer, browser/device, page-speed timings | Your browser | Statistics | Cloudflare | No |
 | Approximate geolocation | country | Derived by Cloudflare from your connection | Statistics | Cloudflare | No |
 
@@ -102,5 +110,6 @@ We do not sell personal information and do not "share" it for cross-context beha
 | **Google LLC** (Google Workspace email) | Email | Email content | U.S. and elsewhere | EU–U.S. DPF / SCCs per Google's terms |
 | **Adobe Inc.** (Adobe Fonts) | Delivering fonts | IP address, browser data | U.S. | Not confirmed yet |
 | **GitHub, Inc.** (GitHub Pages) | Hosting | IP address, request logs | U.S. | Not confirmed yet |
+| **Paddle** (Merchant of Record for software checkout) | Payment, tax, and the receipt when you buy software | Payment details you enter in Paddle Checkout. Bout Labs does not receive or store the card number. | See [Paddle's privacy notice](https://www.paddle.com/legal/privacy) | Paddle's own terms |
 
 {% include privacy-shared-core.md %}

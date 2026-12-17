@@ -29,7 +29,7 @@ layout: default
       </div>
     </div>
 
-    {% if page.stack or page.role or page.status %}
+    {% if page.stack or page.role or page.status or page.price %}
     <div class="row mt-4">
       <div class="col-lg-10">
         <dl class="row small mb-0">
@@ -44,6 +44,10 @@ layout: default
           {% if page.status %}
           <dt class="col-sm-3 text-muted fw-normal">Status</dt>
           <dd class="col-sm-9">{{ page.status }}</dd>
+          {% endif %}
+          {% if page.price %}
+          <dt class="col-sm-3 text-muted fw-normal">Price</dt>
+          <dd class="col-sm-9">{{ page.price }}</dd>
           {% endif %}
         </dl>
       </div>
