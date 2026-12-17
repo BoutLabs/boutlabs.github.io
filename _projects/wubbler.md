@@ -9,16 +9,52 @@ pitch: A monophonic, tube-flavored bass synth for riddim, dubstep, and DnB.
 stack: VST3, macOS 11+ (Universal), Windows 10/11 (x64)
 role: Built at Bout Labs
 status: 1.0. VST3 only. Audio Units and Logic Pro are not supported yet.
+price: $19.99 USD. One-time purchase, no subscription.
+suppress_cta: true
 description: >-
-  Wubbler is a monophonic, tube-flavored bass synth VST3 plug-in from Bout
-  Labs for riddim, dubstep, and DnB. macOS 11+ and Windows 10/11. Logic Pro
-  is not supported in 1.0.
+  Wubbler 1.0 is a monophonic, tube-flavored bass synth VST3 from Bout Labs
+  for riddim, dubstep, and DnB. $19.99 USD, one-time, no subscription.
+  macOS 11+ Universal and Windows 10/11 x64. Logic Pro is not supported.
 links:
   - label: Quickstart
     url: /projects/wubbler/quickstart/
   - label: Support
-    url: /support/
+    url: /support/?product=wubbler
+  - label: Terms
+    url: /terms/
+  - label: Refunds
+    url: /refunds/
+  - label: Privacy
+    url: /privacy/
 ---
+
+<div class="card shadow-sm my-2" id="buy">
+  <div class="card-body p-4">
+    <p class="text-uppercase text-muted small mb-2" style="letter-spacing: 0.08em;">Wubbler 1.0</p>
+    <p class="display-6 fw-bold mb-1">$19.99 <span class="fs-4 fw-normal">USD</span></p>
+    <p class="mb-3">One-time purchase. No subscription.</p>
+    <button type="button" class="btn btn-primary btn-lg px-4 text-wrap" disabled aria-describedby="wubbler-checkout-note">Checkout opening with v1.0 release</button>
+    <p id="wubbler-checkout-note" class="small text-muted mt-3 mb-3">Checkout is not open yet. This button will go to Paddle Checkout when v1.0 is released. The price is $19.99 USD.</p>
+    <p class="mb-2"><strong>A purchase includes</strong></p>
+    <ul class="mb-3">
+      <li>A downloadable macOS VST3 installer (macOS 11 or newer, Universal: Apple Silicon and Intel)</li>
+      <li>A downloadable Windows VST3 installer (Windows 10 or 11, 64-bit)</li>
+      <li>41 factory presets, installed with the plug-in</li>
+      <li>The <a href="{{ '/projects/wubbler/quickstart/' | relative_url }}">Quickstart</a> guide</li>
+      <li>Support at <a href="{{ '/support/?product=wubbler' | relative_url }}">/support/?product=wubbler</a></li>
+    </ul>
+    <p class="mb-3">You get the installers as downloads. The presets ship inside the plug-in. The Quickstart stays on this site. Payment is processed by Paddle as Merchant of Record. Bout Labs does not store your card number.</p>
+    <p class="small mb-0">
+      <a href="{{ '/terms/' | relative_url }}">Terms</a>
+      ·
+      <a href="{{ '/refunds/' | relative_url }}">Refunds</a>
+      ·
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      ·
+      <a href="{{ '/projects/wubbler/quickstart/' | relative_url }}">Quickstart</a>
+    </p>
+  </div>
+</div>
 
 Wubbler is a monophonic bass synthesizer for riddim, dubstep, and DnB. One voice, two oscillators plus a sub, a resonant filter, a growl stage, and a modulation matrix that makes it wobble. The tube flavor is in the growl stage: tube drive, a wavefolder, and a distortion stage that includes a tube mode.
 
