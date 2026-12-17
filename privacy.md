@@ -9,7 +9,7 @@ description: >-
 
 # Bout Labs Privacy Policy
 
-**Effective date:** November 19, 2026 · **Last updated:** November 19, 2026
+**Effective date:** November 19, 2026 · **Last updated:** December 17, 2026
 
 ## About this page
 
@@ -35,7 +35,7 @@ If you submit the inquiry form we receive: your **name**, **email**, **organizat
 * A short notice appears with the form: *"We'll use your details to reply to you. See our Privacy Policy."*
 
 ### 2. The support form (`/support/`)
-If you use the support form we receive your **name**, **email**, the **product** you're asking about (HereNotes, Bout Fitness, Booty Babez, or Bout Labs consulting/other), a **subject**, and your **message**. The form works like the contact form: it sends your entries directly from your browser to **Capsule CRM**, where they're tagged "Support." We use them only to answer you, fix problems, and keep a record of the help we gave (legitimate interests; and contract, if you're a customer).
+If you use the support form we receive your **name**, **email**, the **product** you're asking about (Wubbler, HereNotes, Bout Fitness, Booty Babez, or Bout Labs consulting/other), a **subject**, and your **message**. The form works like the contact form: it sends your entries directly from your browser to **Capsule CRM**, where they're tagged "Support." We use them only to answer you, fix problems, and keep a record of the help we gave (legitimate interests; and contract, if you're a customer).
 
 * **Please don't send** passwords, the contents of your notes, payment details, or health information. We don't need them to help you.
 * How long we keep support requests is in section 6 of the standard terms below.
