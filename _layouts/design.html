@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ page.title }} | Bout Labs design exploration</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include head-favicon.html %}
+  {% if page.fonts %}
+  <link rel="stylesheet" href="{{ page.fonts }}">
+  {% endif %}
+  <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">
+</head>
+<body class="{{ page.body_class }}">
+  <a class="skip" href="#main-content">Skip to content</a>
+  {{ content }}
+</body>
+</html>
