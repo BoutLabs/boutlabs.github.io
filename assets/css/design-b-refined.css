@@ -340,3 +340,11 @@ h2 { letter-spacing: -0.02em; }
 /* B7 only. The Bout Fitness card uses the same cover crop as the other product photos. */
 .dir-b7 .product-fitness .shot-wide { background: #0d1530; }
 .dir-b7 .product-fitness .shot-wide img { object-fit: cover; }
+
+/* B8 only. The closing line sits under the existing CTA heading. */
+.dir-b8 .close-line {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.dir-b8 .close h2 { margin-bottom: 0; }
