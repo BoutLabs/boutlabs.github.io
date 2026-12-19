@@ -333,3 +333,6 @@ h2 { letter-spacing: -0.02em; }
     line-height: 0.98;
   }
 }
+
+/* B6 only. The step headings no longer repeat a gold label above them. */
+.dir-b6 .pillars h2 { margin-top: 0; }
