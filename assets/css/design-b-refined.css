@@ -300,6 +300,12 @@ h2 { letter-spacing: -0.02em; }
 }
 
 /* B5 only. B4 keeps the numbered service labels and the solid hero button. */
+.dir-b5 {
+  background:
+    linear-gradient(rgba(44, 59, 110, 0.22) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(90deg, rgba(44, 59, 110, 0.22) 1px, transparent 1px) 0 0 / 40px 40px,
+    var(--deep);
+}
 .dir-b5 h1 {
   font-size: clamp(2.8rem, 6.4vw, 5.4rem);
   font-weight: 700;
@@ -315,6 +321,12 @@ h2 { letter-spacing: -0.02em; }
 .dir-b5 .cta-outline span { color: var(--gold); margin-left: 0.35rem; }
 .dir-b5 .service-list h3 { margin-top: 0; }
 @media (max-width: 860px) {
+  .dir-b5 {
+    background:
+      linear-gradient(rgba(44, 59, 110, 0.08) 1px, transparent 1px) 0 0 / 40px 40px,
+      linear-gradient(90deg, rgba(44, 59, 110, 0.08) 1px, transparent 1px) 0 0 / 40px 40px,
+      var(--deep);
+  }
   .dir-b5 h1 {
     font-size: clamp(2.35rem, 11vw, 2.85rem);
     max-width: 12ch;
