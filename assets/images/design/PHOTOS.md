@@ -24,4 +24,5 @@ These images are only for the `/design/b2/` and `/design/b3/` explorations.
 - Lil Peewee: captured from the live site at https://lilpeewee.com/
 - Bout Fitness, B2 through B6: progress-ring snapshot from `BoutLabs/bout-fitness-ios` (`test_progressRing_pulse_highContrast.1.png`). No full-screen app screenshot is in the repo or on a current App Store listing.
 - Bout Fitness, B7: Pavel Danilyuk, [A Man Doing Shadow Boxing](https://www.pexels.com/photo/a-man-doing-shadow-boxing-6295816/), [Pexels License](https://www.pexels.com/license/). Cropped to 16:9, with the progress-ring snapshot inset. A real app screenshot is still the eventual replacement.
+- Bout Fitness, B8: Yaroslav Shuraev, [Side View of a Woman Getting Ready to Fight](https://www.pexels.com/photo/side-view-of-a-woman-getting-ready-to-fight-8469885/), [Pexels License](https://www.pexels.com/license/). Cropped to 16:9, with the progress ring on a navy chip and a thin gold border.
 - HereNotes: app icon from `BoutLabs/herenotes-ios`. No app screenshot is in the repo or on a public listing we could find.
