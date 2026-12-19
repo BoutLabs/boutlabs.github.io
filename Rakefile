@@ -130,6 +130,11 @@ task :test => :build do
   %w[/privacy/ /terms/ /refunds/ /support/].each do |href|
     abort "footer is missing #{href}" unless home.include?(href)
   end
+  abort 'homepage is missing the Products nav link' unless home.include?('href="/products/"') && home.include?('>Products<')
+  abort 'homepage is missing the products section' unless home.include?('id="products"')
+  abort 'missing _site/products/index.html' unless File.exist?('_site/products/index.html')
+  abort 'missing _site/projects/index.html' unless File.exist?('_site/projects/index.html')
+  abort 'sitemap is missing /products/' unless File.read('_site/sitemap.xml').include?('/products/')
 
   # html-proofer 5.x option keys (renamed from 3.x):
   #   empty_alt_ignore → ignore_empty_alt
