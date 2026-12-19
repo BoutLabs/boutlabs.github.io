@@ -1,0 +1,97 @@
+---
+layout: design
+title: Direction A — Editorial
+permalink: /design/a/
+robots: noindex, nofollow
+sitemap: false
+body_class: dir-a
+stylesheet: /assets/css/design-a.css
+fonts: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;500;700&display=swap"
+---
+{% include design-nav.html dir="a" %}
+<main id="main-content">
+  <section class="hero">
+    <p class="kicker">AI enablement for teams of about 10 to 80</p>
+    <h1>Your company still runs like agents aren&rsquo;t here yet.</h1>
+    <p class="lede">Bout Labs helps teams of about 10 to 80 people rework how the work actually gets done. Strategy and adoption, workflows built around agents, guardrails, evals, and the engineering to ship it.</p>
+    <a class="cta" href="/contact-us/">Tell us what you&rsquo;re trying to change</a>
+  </section>
+
+  <section class="pillars" aria-label="How the work goes">
+    <article>
+      <p class="num">01</p>
+      <h2>Decide</h2>
+      <p>Figure out which work is worth handing to an agent, and which work still needs a person. Most teams skip this and buy seats instead.</p>
+    </article>
+    <article>
+      <p class="num">02</p>
+      <h2>Redesign</h2>
+      <p>Change the workflow, the handoffs, and who owns the call. Bolting a chatbot onto the old process doesn&rsquo;t count.</p>
+    </article>
+    <article>
+      <p class="num">03</p>
+      <h2>Ship</h2>
+      <p>Evals, guardrails, and hands-on engineering so it runs in the real work. A demo that can&rsquo;t survive Tuesday isn&rsquo;t done.</p>
+    </article>
+  </section>
+
+  <section class="services" id="services">
+    <h2 class="section-title">What we actually do</h2>
+    <article>
+      <h3>AI strategy and adoption</h3>
+      <p>Most companies don&rsquo;t have an AI problem. They have a &ldquo;we bought the tools and nothing changed&rdquo; problem. We help you pick the work, name an owner, and get people actually using it.</p>
+      <a href="/contact-us/?offer=ai-advisory">Talk about AI adoption</a>
+    </article>
+    <article>
+      <h3>Workflows built around agents</h3>
+      <p>Agents don&rsquo;t fit a process designed for people copying data between tabs. We redesign the workflow: what the agent does, what a person reviews, and how you know it went wrong.</p>
+      <p class="aside">Smaller teams. Faster loops. Less theater.</p>
+    </article>
+    <article>
+      <h3>Guardrails, security, and evals</h3>
+      <p>If you can&rsquo;t tell whether the agent is doing the job, you don&rsquo;t have a system. You have a demo. We set up evals, access limits, and the security work that comes with letting software act on its own.</p>
+      <ul>
+        <li>Agent governance and guardrails</li>
+        <li>AI-native security</li>
+        <li>Evals instead of roadmap theater</li>
+        <li>Who reviews the work, and who can stop it</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Fractional CTO and hands-on engineering</h3>
+      <p>Sometimes you need someone to hold the technical line while the team is still small. Sometimes you need people who will sit with your team and build. We do both. As little as one day every two weeks, or as much as shipping it with you.</p>
+      <a href="/contact-us/?offer=fractional-cto">Talk about a fractional CTO</a>
+    </article>
+  </section>
+
+  <section class="products" id="products">
+    <h2 class="section-title">Products</h2>
+    <p class="lede">We also ship our own software. Same people, same standards.</p>
+    <ol>
+      {%- assign sorted = site.projects | sort: 'order' -%}
+      {%- for project in sorted -%}
+      <li>
+        <a href="{{ project.url }}">
+          <span class="kind">{{ project.kind }}</span>
+          <strong>{{ project.title }}</strong>
+          <span>{{ project.pitch }}</span>
+        </a>
+      </li>
+      {%- endfor -%}
+    </ol>
+    <p><a href="/products/">See all products</a></p>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About</h2>
+    <blockquote>Bout Labs is built around one person&rsquo;s judgment.</blockquote>
+    <p>Jesse Curry has spent fifteen years figuring out what&rsquo;s actually true, deciding what&rsquo;s worth building, and getting the right people on it. Today he runs Bout Labs. Same job again.</p>
+    <p><a href="/about/">Read the longer version</a></p>
+  </section>
+
+  <section class="close">
+    <h2>Trying to figure out where agents actually fit?</h2>
+    <a class="cta" href="/contact-us/">Let&rsquo;s talk</a>
+  </section>
+</main>
+{% include design-footer.html dir="a" %}
