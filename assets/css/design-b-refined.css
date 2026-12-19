@@ -1,0 +1,258 @@
+:root {
+  --blue: #2a3b97;
+  --deep: #0b1224;
+  --panel: #121a33;
+  --line: #2c3b6e;
+  --text: #e8ecff;
+  --muted: #c5cee8;
+  --gold: #f0c36a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; max-width: 100%; overflow-x: clip; }
+body {
+  background:
+    linear-gradient(rgba(44, 59, 110, 0.55) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(90deg, rgba(44, 59, 110, 0.55) 1px, transparent 1px) 0 0 / 40px 40px,
+    var(--deep);
+  color: var(--text);
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  line-height: 1.5;
+}
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; color: #111; padding: 0.5rem; z-index: 5; }
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 5vw;
+  background: rgba(11, 18, 36, 0.94);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.brand img { display: block; height: 28px; width: auto; }
+.nav-toggle {
+  display: none;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+  font: inherit;
+  padding: 0.35rem 0.65rem;
+}
+.site-nav { display: flex; gap: 1.1rem; }
+.site-nav a { color: var(--text); text-decoration: none; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.82rem; }
+.nav-cta { color: var(--gold) !important; }
+.hero, .pillars, .services, .products, .about, .close, .site-footer, .diagram-band, .photo-credit {
+  padding-left: 5vw;
+  padding-right: 5vw;
+}
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2rem;
+  align-items: center;
+  padding-top: 4.2rem;
+  padding-bottom: 3.2rem;
+  overflow: hidden;
+}
+.hero-copy, .hero-diagram, .feature-photo { position: relative; z-index: 1; }
+.hero-texture {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-texture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  filter: grayscale(1) contrast(1.2) brightness(0.85);
+  mix-blend-mode: luminosity;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(11, 18, 36, 0.82) 0%, rgba(11, 18, 36, 0.48) 52%, rgba(42, 59, 151, 0.22) 100%),
+    linear-gradient(180deg, rgba(11, 18, 36, 0.18), rgba(11, 18, 36, 0.55));
+}
+.dir-b3 .hero::after {
+  background: linear-gradient(180deg, rgba(11, 18, 36, 0.15), rgba(11, 18, 36, 0.35));
+}
+.kicker, .tag {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  font-size: 0.78rem;
+}
+h1 {
+  font-size: clamp(2.4rem, 5.6vw, 4.6rem);
+  line-height: 0.98;
+  margin: 0.45rem 0 1rem;
+  max-width: 13ch;
+  letter-spacing: -0.03em;
+}
+h2 { letter-spacing: -0.02em; }
+.lede { color: var(--muted); max-width: 38rem; font-size: 1.05rem; }
+.cta {
+  display: inline-block;
+  margin-top: 1.2rem;
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.85rem 1.1rem;
+  font-weight: 700;
+  border: 1px solid #8ea0e8;
+}
+.workflow {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #10182f;
+}
+.gridlines { opacity: 0.55; }
+.flows path {
+  stroke-dasharray: 7 9;
+  stroke-dashoffset: 0;
+}
+.feature-photo {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: #10182f;
+  position: relative;
+  overflow: hidden;
+}
+.feature-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) contrast(1.12) brightness(0.92);
+}
+.feature-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 2.4rem 0;
+  pointer-events: none;
+  background:
+    linear-gradient(155deg, rgba(42, 59, 151, 0.78), rgba(18, 32, 84, 0.42) 58%, rgba(240, 195, 106, 0.38));
+  mix-blend-mode: color;
+}
+.feature-photo figcaption {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  color: var(--gold);
+  background: #10182f;
+  border-top: 1px solid var(--line);
+}
+.diagram-band { padding-top: 0.5rem; padding-bottom: 1.5rem; }
+.diagram-band .workflow { max-width: 46rem; }
+.pillars, .service-grid, .product-grid { display: grid; gap: 1rem; }
+.pillars { grid-template-columns: repeat(3, 1fr); padding-bottom: 2rem; }
+.pillars article, .service-grid article, .product, .about, .close {
+  background: rgba(18, 26, 51, 0.94);
+  border: 1px solid var(--line);
+}
+.pillars article { padding: 1.35rem 1.25rem 1.2rem; border-top: 2px solid var(--gold); }
+.pillars h2 { font-size: 1.7rem; margin: 0.2rem 0 0.5rem; }
+.service-grid article, .about, .close { padding: 1.25rem; }
+.services, .products, .about, .close {
+  margin: 0 5vw 1.25rem;
+  padding: 1.6rem;
+  background: rgba(18, 26, 51, 0.94);
+  border: 1px solid var(--line);
+}
+.services h2, .products h2, .about h2, .close h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); margin: 0.2rem 0 0.6rem; }
+.service-grid, .product-grid { grid-template-columns: repeat(2, 1fr); margin-top: 1.25rem; }
+.service-grid h3 { margin-top: 0; }
+.product { display: block; color: inherit; text-decoration: none; overflow: hidden; }
+.shot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 1rem;
+  background:
+    linear-gradient(rgba(44, 59, 110, 0.45) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgba(44, 59, 110, 0.45) 1px, transparent 1px) 0 0 / 24px 24px,
+    #0d1530;
+  border-bottom: 1px solid var(--line);
+}
+.shot img { display: block; width: 100%; height: auto; }
+.shot-wide img { border: 1px solid #3d4f8f; }
+.shot-phone img, .shot-icon img {
+  width: min(220px, 70%);
+  border: 8px solid #1b2748;
+  border-radius: 28px;
+  box-shadow: 0 0 0 1px #8ea0e8;
+}
+.shot-icon img { border-radius: 36px; }
+.product h3, .product p, .product .tag { padding-left: 1rem; padding-right: 1rem; }
+.product h3 { margin-bottom: 0.3rem; font-size: 1.35rem; }
+.product p:last-child { padding-bottom: 1rem; color: var(--muted); }
+.services a, .products a, .about a, .photo-credit a { color: var(--gold); }
+.aside { font-family: "IBM Plex Mono", ui-monospace, monospace; color: var(--gold); }
+.close { display: flex; justify-content: space-between; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.texture-band {
+  height: 140px;
+  margin: 0 0 1.25rem;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+.texture-band img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  opacity: 0.46;
+  filter: grayscale(1) contrast(1.1) brightness(0.65);
+  mix-blend-mode: luminosity;
+}
+.texture-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(42, 59, 151, 0.45), rgba(11, 18, 36, 0.35));
+  pointer-events: none;
+}
+.site-footer { padding-top: 1.5rem; padding-bottom: 0.4rem; color: var(--muted); }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+.site-footer a { color: var(--text); }
+.photo-credit { color: var(--muted); font-size: 0.82rem; padding-bottom: 2rem; }
+@media (max-width: 860px) {
+  .nav-toggle { display: inline-block; }
+  .site-nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--deep); padding: 1rem 5vw; flex-direction: column; border-bottom: 1px solid var(--line); }
+  .site-nav.is-open { display: flex; }
+  .hero, .pillars, .service-grid, .product-grid { grid-template-columns: 1fr; }
+  h1 { max-width: none; }
+  .hero { padding-top: 2.4rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .product:hover { border-color: var(--gold); }
+  .flows path { animation: flow 1.6s linear infinite; }
+  .node { animation: pulse 2.8s ease-in-out infinite; }
+  .node-delay { animation-delay: 0.4s; }
+  .node-delay-2 { animation-delay: 0.8s; }
+  .node-delay-3 { animation-delay: 1.2s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flows path, .node { animation: none; }
+}
+@keyframes flow {
+  to { stroke-dashoffset: -32; }
+}
+@keyframes pulse {
+  0%, 100% { stroke: #8ea0e8; }
+  50% { stroke: #f0c36a; }
+}
