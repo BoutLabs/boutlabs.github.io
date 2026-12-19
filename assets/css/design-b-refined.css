@@ -256,3 +256,45 @@ h2 { letter-spacing: -0.02em; }
   0%, 100% { stroke: #8ea0e8; }
   50% { stroke: #f0c36a; }
 }
+
+/* B4 only. B2 keeps the earlier services grid and product frames. */
+.dir-b4 .services {
+  background: transparent;
+  border: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.dir-b4 .service-list { margin-top: 1.4rem; }
+.dir-b4 .service-list article {
+  padding: 1.5rem 0 1.6rem;
+  border-top: 1px solid var(--line);
+  background: transparent;
+}
+.dir-b4 .service-list article:last-child { border-bottom: 1px solid var(--line); }
+.dir-b4 .service-list h3 {
+  margin: 0.25rem 0 0.55rem;
+  font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  max-width: 18ch;
+}
+.dir-b4 .service-list p,
+.dir-b4 .service-list ul { max-width: 42rem; color: var(--muted); }
+.dir-b4 .service-list a { display: inline-block; margin-top: 0.7rem; }
+.dir-b4 .shot-wide {
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  padding: 0;
+}
+.dir-b4 .shot-wide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+}
+.dir-b4 .product-fitness .shot-wide { background: #fff; }
+.dir-b4 .product-fitness .shot-wide img { object-fit: contain; }
+@media (max-width: 860px) {
+  .dir-b4 .service-list h3 { max-width: none; font-size: 1.7rem; }
+  .dir-b4 .services { margin-left: 5vw; margin-right: 5vw; }
+}
