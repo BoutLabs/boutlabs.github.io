@@ -1,0 +1,125 @@
+:root {
+  --blue: #2a3b97;
+  --ink: #111111;
+  --paper: #f7f4ee;
+  --muted: #4a463f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; max-width: 100%; overflow-x: clip; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Schibsted Grotesk", system-ui, sans-serif;
+  line-height: 1.5;
+}
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: 0.5rem 0.75rem; z-index: 5; }
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 6vw;
+  background: var(--blue);
+}
+.brand img { display: block; height: 28px; width: auto; }
+.nav-toggle {
+  display: none;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.5);
+  padding: 0.4rem 0.7rem;
+  font: inherit;
+}
+.site-nav { display: flex; gap: 1.25rem; align-items: center; }
+.site-nav a { color: #fff; text-decoration: none; font-size: 0.95rem; }
+.site-nav a:hover, .site-nav a:focus-visible { text-decoration: underline; }
+.nav-cta { border-bottom: 1px solid #fff; }
+.hero, .pillars, .services, .products, .about, .close, .site-footer {
+  padding-left: 6vw;
+  padding-right: 6vw;
+}
+.hero { padding-top: 5.5rem; padding-bottom: 4rem; max-width: 58rem; }
+.kicker {
+  margin: 0 0 1.25rem;
+  color: var(--blue);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+h1 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(3rem, 9vw, 6.4rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.5rem;
+}
+.lede { font-size: 1.2rem; max-width: 38rem; color: var(--muted); }
+.cta {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.9rem 1.2rem;
+  font-weight: 700;
+}
+.cta:hover, .cta:focus-visible { background: #1d2b73; }
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 4rem;
+  border-top: 1px solid #111;
+}
+.num { font-family: "Instrument Serif", Georgia, serif; font-size: 2rem; color: var(--blue); margin: 0; }
+.pillars h2, .section-title, .services h3, .close h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+}
+.pillars h2 { font-size: 2rem; margin: 0.2rem 0 0.6rem; }
+.section-title { font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 0 0 1.5rem; }
+.services, .products, .about { padding-top: 3.5rem; padding-bottom: 3.5rem; border-top: 1px solid #111; }
+.services article { display: grid; grid-template-columns: minmax(12rem, 18rem) 1fr; gap: 1.5rem 3rem; padding: 1.75rem 0; border-top: 1px solid #d7d1c6; }
+.services h3 { margin: 0; font-size: 1.8rem; }
+.services a, .products a, .about a { color: var(--blue); }
+.aside { font-family: "Instrument Serif", Georgia, serif; font-size: 1.4rem; }
+.products ol { list-style: none; padding: 0; margin: 2rem 0; }
+.products li a {
+  display: grid;
+  grid-template-columns: 8rem 12rem 1fr;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid #d7d1c6;
+  text-decoration: none;
+  color: inherit;
+}
+.kind { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; color: var(--muted); }
+.about blockquote {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.1;
+  margin: 0 0 1.25rem;
+  max-width: 18ch;
+}
+.close { padding-top: 4rem; padding-bottom: 4rem; background: var(--ink); color: #fff; }
+.close h2 { font-size: clamp(2rem, 5vw, 3.4rem); max-width: 16ch; }
+.close .cta { background: #fff; color: var(--ink); }
+.site-footer { padding-top: 2rem; padding-bottom: 2.5rem; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+.site-footer a { color: var(--blue); }
+.preview-note { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 800px) {
+  .nav-toggle { display: inline-block; }
+  .site-nav { display: none; position: absolute; left: 0; right: 0; top: 60px; background: var(--blue); padding: 1rem 6vw 1.25rem; flex-direction: column; align-items: flex-start; }
+  .site-nav.is-open { display: flex; }
+  .site-header { position: relative; }
+  .pillars, .services article, .products li a { grid-template-columns: 1fr; }
+  .hero { padding-top: 3rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cta { transition: background 160ms ease; }
+}
