@@ -1,10 +1,9 @@
 title: Bout Labs
 email: jcurry@boutlabs.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Bout Labs is your trusted technology partner. We bring the right resources
-  at the right time to make your ideas a reality. Our human-centered approach
-  to software makes us the perfect complement to your team. We help you
-  quickly make the right decisions to move your projects and your team forward.
+  Bout Labs helps companies of about 10 to 80 people rework teams, workflows,
+  and processes for AI agents. Strategy, adoption, guardrails, evals, and
+  the engineering to ship it.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.boutlabs.com" # the base hostname & protocol for your site
 twitter_username: boutlabs
