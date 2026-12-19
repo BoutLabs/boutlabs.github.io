@@ -298,3 +298,26 @@ h2 { letter-spacing: -0.02em; }
   .dir-b4 .service-list h3 { max-width: none; font-size: 1.7rem; }
   .dir-b4 .services { margin-left: 5vw; margin-right: 5vw; }
 }
+
+/* B5 only. B4 keeps the numbered service labels and the solid hero button. */
+.dir-b5 h1 {
+  font-size: clamp(2.8rem, 6.4vw, 5.4rem);
+  font-weight: 700;
+  line-height: 0.94;
+  max-width: 11ch;
+}
+.dir-b5 .cta-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--gold);
+  font-weight: 700;
+}
+.dir-b5 .cta-outline span { color: var(--gold); margin-left: 0.35rem; }
+.dir-b5 .service-list h3 { margin-top: 0; }
+@media (max-width: 860px) {
+  .dir-b5 h1 {
+    font-size: clamp(2.35rem, 11vw, 2.85rem);
+    max-width: 12ch;
+    line-height: 0.98;
+  }
+}
