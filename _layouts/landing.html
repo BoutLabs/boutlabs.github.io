@@ -1,15 +1,21 @@
 <!doctype html>
 <html lang="en">
-{% include head.html %}
-
-  <body>
-    {% include skip-link.html %}
-    {% include header.html %}
-    <main id="main-content" tabindex="-1">
-      {{ content }}
-    </main>
-    {% include footer.html %}
-    {% unless page.suppress_cta %}{% include cta-bar.html %}{% endunless %}
-    {% include body-javascript.html %}
-  </body>
+<head>
+  {% include cloudflare-analytics.html %}
+  {% include head-meta.html %}
+  {% include head-favicon.html %}
+  {% include head-title.html %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+</head>
+<body class="site-page">
+  <a class="skip" href="#main-content">Skip to content</a>
+  {% include home-nav.html %}
+  <main id="main-content" tabindex="-1">
+    {{ content }}
+  </main>
+  {% include home-footer.html %}
+  {% unless page.suppress_cta %}{% include cta-bar.html %}{% endunless %}
+</body>
 </html>
