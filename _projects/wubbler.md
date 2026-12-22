@@ -33,6 +33,11 @@ links:
     url: /privacy/
 ---
 
+<!-- Hero: replace with demo video when ready -->
+<figure class="mb-4">
+  <img src="/assets/images/wubbler/wubbler-main.webp" srcset="/assets/images/wubbler/wubbler-main.webp 1024w, /assets/images/wubbler/wubbler-main@2x.webp 2048w" sizes="(max-width: 860px) 92vw, 720px" alt="Wubbler main screen" width="1024" height="669" decoding="async" class="img-fluid rounded shadow-sm">
+</figure>
+
 <div class="card shadow-sm my-2" id="buy">
   <div class="card-body p-4">
     <p class="text-uppercase text-muted small mb-2" style="letter-spacing: 0.08em;">Wubbler 1.0</p>
