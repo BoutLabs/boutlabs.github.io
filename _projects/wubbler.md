@@ -62,6 +62,21 @@ links:
   </div>
 </div>
 
+<figure class="mb-4">
+  <img src="/assets/images/wubbler/wubbler-main.webp" srcset="/assets/images/wubbler/wubbler-main.webp 1024w, /assets/images/wubbler/wubbler-main@2x.webp 2048w" sizes="(max-width: 860px) 92vw, 720px" alt="Wubbler 1.0 Main tab with the Growl FM Beast preset: oscillators, filter, sub and voice, master, envelopes, two LFOs, cross-mod, growl stage, and four macros" width="1024" height="669" loading="lazy" decoding="async" class="img-fluid rounded shadow-sm">
+  <figcaption class="small text-muted mt-2">Main: oscillators, filter, envelopes, LFOs, and the growl stage.</figcaption>
+</figure>
+
+<figure class="mb-4">
+  <img src="/assets/images/wubbler/wubbler-mod-matrix.webp" srcset="/assets/images/wubbler/wubbler-mod-matrix.webp 1024w, /assets/images/wubbler/wubbler-mod-matrix@2x.webp 2048w" sizes="(max-width: 860px) 92vw, 720px" alt="Wubbler 1.0 Mod Matrix tab: 16 modulation slots, with ten active routes from LFO 1, LFO 2, and the macros to filter, FM, distortion, width, chorus, and squash" width="1024" height="669" loading="lazy" decoding="async" class="img-fluid rounded shadow-sm">
+  <figcaption class="small text-muted mt-2">Mod Matrix: 16 slots for routing LFOs, envelopes, MIDI, and macros.</figcaption>
+</figure>
+
+<figure class="mb-4">
+  <img src="/assets/images/wubbler/wubbler-fx.webp" srcset="/assets/images/wubbler/wubbler-fx.webp 1024w, /assets/images/wubbler/wubbler-fx@2x.webp 2048w" sizes="(max-width: 860px) 92vw, 720px" alt="Wubbler 1.0 FX tab: Chorus, Squash, Width, and Clipper modules in a row" width="1024" height="669" loading="lazy" decoding="async" class="img-fluid rounded shadow-sm">
+  <figcaption class="small text-muted mt-2">FX: Chorus, Squash, Width, and Clipper.</figcaption>
+</figure>
+
 Wubbler is a monophonic bass synthesizer for riddim, dubstep, and DnB. One voice, two oscillators plus a sub, a resonant filter, a growl stage, and a modulation matrix that makes it wobble. The tube flavor is in the growl stage: tube drive, a wavefolder, and a distortion stage that includes a tube mode.
 
 ## Where it runs
@@ -73,6 +88,8 @@ Wubbler 1.0 is a **VST3** instrument. It makes sound from MIDI notes and has no 
 - Any DAW that loads VST3 plug-ins, including Ableton Live, Reaper, Bitwig, FL Studio, Cubase, and others.
 
 **Logic Pro is not supported in 1.0.** Logic only loads Audio Units, and the AU version is coming later.
+
+The Windows installer is not code-signed yet, so Windows may show a SmartScreen prompt. Choose **More info**, then **Run anyway**.
 
 How to install and uninstall, where presets live, and a five-step first sound are in the [Quickstart](/projects/wubbler/quickstart/). If it does not show up in the plug-in list, start with [Support](/support/).
 
