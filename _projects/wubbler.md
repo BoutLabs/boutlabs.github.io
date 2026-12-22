@@ -35,9 +35,11 @@ links:
     <p class="mb-3">One-time purchase. No subscription.</p>
     {% if site.wubbler_payment_link and site.wubbler_payment_link != "" %}
     <a class="btn btn-primary btn-lg px-4 text-wrap" href="{{ site.wubbler_payment_link }}">Buy Wubbler</a>
+    <p class="small text-muted mt-2 mb-0"><a href="{{ '/refunds/' | relative_url }}">14-day full refund</a>. VST3 for macOS 11+ and Windows 10/11. Not for Logic Pro.</p>
     <p id="wubbler-checkout-note" class="small text-muted mt-3 mb-3">Checkout is handled by Stripe. After you pay, we email your license key and download links. The price is $29.99 USD.</p>
     {% else %}
     <button type="button" class="btn btn-primary btn-lg px-4 text-wrap" disabled aria-describedby="wubbler-checkout-note">Available soon</button>
+    <p class="small text-muted mt-2 mb-0"><a href="{{ '/refunds/' | relative_url }}">14-day full refund</a>. VST3 for macOS 11+ and Windows 10/11. Not for Logic Pro.</p>
     <p id="wubbler-checkout-note" class="small text-muted mt-3 mb-3">Checkout is not open yet. The price is $29.99 USD.</p>
     {% endif %}
     <p class="mb-2"><strong>A purchase includes</strong></p>
