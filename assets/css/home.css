@@ -415,6 +415,10 @@ body.site-page textarea:focus-visible {
 }
 .site-page img, .site-page picture { max-width: 100%; height: auto; }
 .site-page .brand img { width: auto; height: 28px; max-width: none; }
+.site-page .img-fluid, .site-page .d-block { display: block; }
+.site-page .w-100 { width: 100%; }
+.site-page .list-unstyled { list-style: none; padding-left: 0; }
+.site-page svg.bi { width: 1em; height: 1em; fill: currentColor; flex: none; }
 .site-page .project-hero img,
 .site-page .post-hero img {
   display: block;
