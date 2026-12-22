@@ -18,7 +18,7 @@ booking_url: ""
 # Payment Link exists. An empty value shows a disabled "Available soon" button.
 # TODO(jesse): paste the Payment Link URL, e.g. https://buy.stripe.com/...
 # Set the Payment Link success URL to https://www.boutlabs.com/wubbler/thanks/
-wubbler_payment_link: ""
+wubbler_payment_link: "https://buy.stripe.com/fZufZgbDN8nfevsfPS0ZW00"
 # Cloudflare Web Analytics beacon token. Public: it is rendered into the page.
 # Leave blank until the site exists in the Cloudflare dashboard. An empty
 # value outputs no script. www.boutlabs.com is not proxied through Cloudflare,
