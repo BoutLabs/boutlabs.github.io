@@ -230,6 +230,11 @@ Format rules:
   Universal Analytics (`UA-143690680-1`) was removed. Don't put it back.
   www is not proxied through Cloudflare, so the beacon is not injected
   automatically.
+- **Wubbler checkout is a Stripe Payment Link.** Paste the URL into
+  `wubbler_payment_link` in `_config.yml`. While that value is empty,
+  `/projects/wubbler/` shows a disabled **Available soon** button. Set the
+  Payment Link success URL to `https://www.boutlabs.com/wubbler/thanks/`.
+  Stripe Managed Payments is the merchant of record.
 
 <!-- hypeman:campaign-loop:start v=1 -->
 ## Marketing & promotion (hypeman)

@@ -9,11 +9,11 @@ pitch: A monophonic, tube-flavored bass synth for riddim, dubstep, and DnB.
 stack: VST3, macOS 11+ (Universal), Windows 10/11 (x64)
 role: Built at Bout Labs
 status: 1.0. VST3 only. Audio Units and Logic Pro are not supported yet.
-price: $19.99 USD. One-time purchase, no subscription.
+price: $29.99 USD. One-time purchase, no subscription.
 suppress_cta: true
 description: >-
   Wubbler 1.0 is a monophonic, tube-flavored bass synth VST3 from Bout Labs
-  for riddim, dubstep, and DnB. $19.99 USD, one-time, no subscription.
+  for riddim, dubstep, and DnB. $29.99 USD, one-time, no subscription.
   macOS 11+ Universal and Windows 10/11 x64. Logic Pro is not supported.
 links:
   - label: Quickstart
@@ -31,19 +31,25 @@ links:
 <div class="card shadow-sm my-2" id="buy">
   <div class="card-body p-4">
     <p class="text-uppercase text-muted small mb-2" style="letter-spacing: 0.08em;">Wubbler 1.0</p>
-    <p class="display-6 fw-bold mb-1">$19.99 <span class="fs-4 fw-normal">USD</span></p>
+    <p class="display-6 fw-bold mb-1">$29.99 <span class="fs-4 fw-normal">USD</span></p>
     <p class="mb-3">One-time purchase. No subscription.</p>
-    <button type="button" class="btn btn-primary btn-lg px-4 text-wrap" disabled aria-describedby="wubbler-checkout-note">Checkout opening with v1.0 release</button>
-    <p id="wubbler-checkout-note" class="small text-muted mt-3 mb-3">Checkout is not open yet. This button will go to Paddle Checkout when v1.0 is released. The price is $19.99 USD.</p>
+    {% if site.wubbler_payment_link and site.wubbler_payment_link != "" %}
+    <a class="btn btn-primary btn-lg px-4 text-wrap" href="{{ site.wubbler_payment_link }}">Buy Wubbler</a>
+    <p id="wubbler-checkout-note" class="small text-muted mt-3 mb-3">Checkout is handled by Stripe. After you pay, we email your license key and download links. The price is $29.99 USD.</p>
+    {% else %}
+    <button type="button" class="btn btn-primary btn-lg px-4 text-wrap" disabled aria-describedby="wubbler-checkout-note">Available soon</button>
+    <p id="wubbler-checkout-note" class="small text-muted mt-3 mb-3">Checkout is not open yet. The price is $29.99 USD.</p>
+    {% endif %}
     <p class="mb-2"><strong>A purchase includes</strong></p>
     <ul class="mb-3">
-      <li>A downloadable macOS VST3 installer (macOS 11 or newer, Universal: Apple Silicon and Intel)</li>
+      <li>A license key, emailed after purchase</li>
+      <li>A downloadable macOS VST3 installer: a signed and notarized universal <code>.pkg</code> (macOS 11 or newer, Apple Silicon and Intel)</li>
       <li>A downloadable Windows VST3 installer (Windows 10 or 11, 64-bit)</li>
       <li>41 factory presets, installed with the plug-in</li>
       <li>The <a href="{{ '/projects/wubbler/quickstart/' | relative_url }}">Quickstart</a> guide</li>
-      <li>Support at <a href="{{ '/support/?product=wubbler' | relative_url }}">/support/?product=wubbler</a></li>
+      <li>Support at <a href="mailto:support@boutlabs.com">support@boutlabs.com</a> or <a href="{{ '/support/?product=wubbler' | relative_url }}">/support/?product=wubbler</a></li>
     </ul>
-    <p class="mb-3">You get the installers as downloads. The presets ship inside the plug-in. The Quickstart stays on this site. Payment is processed by Paddle as Merchant of Record. Bout Labs does not store your card number.</p>
+    <p class="mb-3">After purchase, we email your license key and download links. The presets ship inside the plug-in. The Quickstart stays on this site. Payment is processed by Stripe with Stripe Managed Payments. Stripe is the merchant of record and handles sales tax, VAT, and receipts. Bout Labs does not store your card number.</p>
     <p class="small mb-0">
       <a href="{{ '/terms/' | relative_url }}">Terms</a>
       ·
