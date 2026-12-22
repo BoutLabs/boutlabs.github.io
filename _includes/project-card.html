@@ -1,7 +1,13 @@
 <a class="project-card" href="{{ include.project.url }}">
+  {% if include.project.thumb %}
+  <div class="project-card-thumb">
+    <img src="{{ include.project.thumb }}" alt="{{ include.project.thumb_alt | default: include.project.title }}" width="{{ include.project.thumb_width | default: 320 }}" height="{{ include.project.thumb_height | default: 209 }}" loading="lazy" decoding="async">
+  </div>
+  {% else %}
   <div class="project-card-mark">
     <img src="{{ include.project.mark | default: '/assets/images/bout-labs-circle.svg' }}" alt="" role="presentation">
   </div>
+  {% endif %}
   <div class="project-card-body">
     <p class="project-card-kind">{{ include.project.kind | default: 'Project' }}</p>
     <h2 class="project-card-title">{{ include.project.title }}</h2>

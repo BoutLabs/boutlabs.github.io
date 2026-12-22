@@ -2,7 +2,7 @@
 layout: project
 title: Lil Peewee
 permalink: /projects/lil-peewee/
-order: 2
+order: 3
 kind: Web app
 hero: /assets/images/projects/lil-peewee.png
 pitch: A parent-facing potty-training resource. Calm, evidence-driven, and free where it matters most.

@@ -3,7 +3,7 @@ layout: project
 title: HereNotes
 document_title: "HereNotes — Notes that know where they are"
 permalink: /projects/herenotes/
-order: 3
+order: 4
 kind: iPhone app
 hero: /assets/images/projects/herenotes.png
 pitch: Notes that know where they are.

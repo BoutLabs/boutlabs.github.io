@@ -8,9 +8,16 @@
     </div>
 
     <div class="project-grid pt-4">
-      {%- assign sorted = site.projects | sort: 'order' -%}
-      {%- for project in sorted -%}
-        {% include project-card.html project=project %}
+      {%- assign ordered = site.projects | sort: 'order' -%}
+      {%- for project in ordered -%}
+        {%- if project.title == 'Wubbler' -%}
+          {% include project-card.html project=project %}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- for project in ordered -%}
+        {%- unless project.title == 'Wubbler' -%}
+          {% include project-card.html project=project %}
+        {%- endunless -%}
       {%- endfor -%}
     </div>
   </div>
