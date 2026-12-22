@@ -46,7 +46,9 @@
   <meta content="{{ site.url }}/about/" property="article:author">
 {% endif %}
 
-{% if page.hero %}
+{% if page.image %}
+  <meta content="{{ site.url }}{{ page.image }}" property="og:image">
+{% elsif page.hero %}
   <meta content="{{ site.url }}{{ page.hero }}" property="og:image">
 {% else %}
   <meta content="{{ site.url }}/assets/images/coder-at-computer.png" property="og:image">

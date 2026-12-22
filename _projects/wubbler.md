@@ -3,8 +3,13 @@ layout: project
 title: Wubbler
 document_title: "Wubbler — Monophonic bass synth"
 permalink: /projects/wubbler/
-order: 4
+order: 1
 kind: VST3 plug-in
+image: /assets/images/wubbler/wubbler-main.png
+thumb: /assets/images/wubbler/wubbler-main-card.webp
+thumb_alt: Wubbler 1.0 main panel with the Growl FM Beast preset
+thumb_width: 640
+thumb_height: 418
 pitch: A monophonic, tube-flavored bass synth for riddim, dubstep, and DnB.
 stack: VST3, macOS 11+ (Universal), Windows 10/11 (x64)
 role: Built at Bout Labs

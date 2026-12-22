@@ -2,7 +2,7 @@
 layout: project
 title: Bout Fitness
 permalink: /projects/bout-fitness/
-order: 1
+order: 2
 kind: iOS app
 hero: /assets/images/projects/bout-fitness.png
 pitch: Focused work sessions, modeled as boxing Rounds &mdash; work in the ring, recover in your Corner, never leave the desk for long.

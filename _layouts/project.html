@@ -28,31 +28,6 @@ layout: default
         {% endif %}
       </div>
     </div>
-
-    {% if page.stack or page.role or page.status or page.price %}
-    <div class="row mt-4">
-      <div class="col-lg-10">
-        <dl class="row small mb-0">
-          {% if page.stack %}
-          <dt class="col-sm-3 text-muted fw-normal">Stack</dt>
-          <dd class="col-sm-9">{{ page.stack }}</dd>
-          {% endif %}
-          {% if page.role %}
-          <dt class="col-sm-3 text-muted fw-normal">Bout Labs&rsquo; role</dt>
-          <dd class="col-sm-9">{{ page.role }}</dd>
-          {% endif %}
-          {% if page.status %}
-          <dt class="col-sm-3 text-muted fw-normal">Status</dt>
-          <dd class="col-sm-9">{{ page.status }}</dd>
-          {% endif %}
-          {% if page.price %}
-          <dt class="col-sm-3 text-muted fw-normal">Price</dt>
-          <dd class="col-sm-9">{{ page.price }}</dd>
-          {% endif %}
-        </dl>
-      </div>
-    </div>
-    {% endif %}
   </div>
 </div>
 
@@ -75,6 +50,33 @@ layout: default
           </li>
           {% endfor %}
         </ul>
+      </div>
+    </div>
+    {% endif %}
+
+    {% if page.stack or page.role or page.status or page.price %}
+    <div class="row pt-4">
+      <div class="col-lg-8 mx-auto">
+        <aside class="project-details">
+          <dl>
+            {% if page.stack %}
+            <dt>Stack</dt>
+            <dd>{{ page.stack }}</dd>
+            {% endif %}
+            {% if page.role %}
+            <dt>Bout Labs&rsquo; role</dt>
+            <dd>{{ page.role }}</dd>
+            {% endif %}
+            {% if page.status %}
+            <dt>Status</dt>
+            <dd>{{ page.status }}</dd>
+            {% endif %}
+            {% if page.price %}
+            <dt>Price</dt>
+            <dd>{{ page.price }}</dd>
+            {% endif %}
+          </dl>
+        </aside>
       </div>
     </div>
     {% endif %}
