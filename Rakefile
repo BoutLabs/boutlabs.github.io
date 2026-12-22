@@ -19,6 +19,7 @@ task :test => :build do
     _site/wubbler/quickstart/index.html
     _site/terms/index.html
     _site/refunds/index.html
+    _site/wubbler/thanks/index.html
   ]
   required.each do |path|
     abort "missing #{path}" unless File.exist?(path)
@@ -58,6 +59,9 @@ task :test => :build do
   if File.read('_site/sitemap.xml').include?('/support/thanks/')
     abort 'support thanks page was added to the sitemap'
   end
+  if File.read('_site/sitemap.xml').include?('/wubbler/thanks/')
+    abort 'Wubbler thanks page was added to the sitemap'
+  end
 
   sitemap = File.read('_site/sitemap.xml')
   unless sitemap.include?('/projects/wubbler/') &&
@@ -88,16 +92,26 @@ task :test => :build do
 
   wubbler = File.read('_site/projects/wubbler/index.html')
   [
-    '$19.99',
-    'Checkout opening with v1.0 release',
+    '$29.99',
     '/terms/',
     '/refunds/',
     '/privacy/',
     '/projects/wubbler/quickstart/',
     '/support/?product=wubbler',
-    'One-time purchase'
+    'One-time purchase',
+    'Stripe',
+    'merchant of record',
+    'license key'
   ].each do |needle|
     abort "wubbler page is missing #{needle}" unless wubbler.include?(needle)
+  end
+  payment_link = File.read('_config.yml')[/^wubbler_payment_link:\s*(.*)$/, 1].to_s.strip.gsub(/\A["']|["']\z/, '')
+  if payment_link.empty?
+    abort 'wubbler page is missing the Available soon button' unless wubbler.include?('Available soon')
+    abort 'wubbler Buy button should be disabled while the Payment Link is empty' unless wubbler.include?('disabled')
+  else
+    abort 'wubbler page is missing the Buy button' unless wubbler.include?('Buy Wubbler')
+    abort 'wubbler Buy button is missing the Payment Link' unless wubbler.include?(payment_link)
   end
   if wubbler.match?(/Greystar|jcurry@boutlabs\.com/)
     abort 'wubbler page includes a name or address that does not belong there'
@@ -109,9 +123,10 @@ task :test => :build do
       'Bout Labs, LLC',
       'Tampa',
       'Florida',
-      'Paddle',
-      'Checkout Buyer Terms',
-      '/support/'
+      'Stripe',
+      'merchant of record',
+      '/support/',
+      'support@boutlabs.com'
     ].each do |needle|
       abort "#{slug} page is missing #{needle}" unless html.include?(needle)
     end
@@ -120,11 +135,29 @@ task :test => :build do
   abort 'refunds page is missing the 14-day window' unless refunds.include?('14 days')
   terms = File.read('_site/terms/index.html')
   abort 'terms page is missing the EULA' unless terms.include?('End User License Agreement')
+  abort 'terms page is missing the current Wubbler price' unless terms.include?('$29.99')
 
   privacy = File.read('_site/privacy/index.html')
-  unless privacy.include?('Merchant of Record') && privacy.include?('payment card number')
-    abort 'privacy page is missing the Paddle purchase note'
+  unless privacy.include?('merchant of record') && privacy.include?('payment card number') && privacy.include?('Stripe')
+    abort 'privacy page is missing the Stripe purchase note'
   end
+
+  thanks = File.read('_site/wubbler/thanks/index.html')
+  abort 'Wubbler thanks page is missing noindex' unless thanks.include?('name="robots" content="noindex"')
+  [
+    'license key',
+    'download links',
+    'spam',
+    'support@boutlabs.com'
+  ].each do |needle|
+    abort "Wubbler thanks page is missing #{needle}" unless thanks.include?(needle)
+  end
+
+  leftover = built.select do |path|
+    html = File.read(path)
+    html.match?(/Paddle|paddle\.com|19\.99/)
+  end
+  abort "Paddle or $19.99 still rendered:\n#{leftover.join("\n")}" unless leftover.empty?
 
   home = File.read('_site/index.html')
   %w[/privacy/ /terms/ /refunds/ /support/].each do |href|
@@ -147,7 +180,11 @@ task :test => :build do
     ignore_urls: [
       # LinkedIn 999s automated requests against /company/ pages; ignore to
       # avoid spurious failures. See docs/LESSONS.md.
-      %r{https?://www\.linkedin\.com/company/boutlabs}
+      %r{https?://www\.linkedin\.com/company/boutlabs},
+      # Stripe Payment Links can 404 html-proofer before the link is live, and
+      # Stripe sometimes blocks automated requests. Ignore so pasting the URL
+      # into wubbler_payment_link does not fail CI.
+      %r{https?://buy\.stripe\.com/}
     ],
     swap_urls: {
       # Canonical/OG tags render fully-qualified boutlabs.com URLs (see

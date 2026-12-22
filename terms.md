@@ -4,12 +4,12 @@ title: Terms & Conditions
 permalink: /terms/
 description: >-
   Terms for Bout Labs websites and digital software, including Wubbler.
-  Software purchases are processed by Paddle as Merchant of Record.
+  Software purchases are processed by Stripe as merchant of record.
 ---
 
 # Terms & Conditions
 
-**Effective date:** December 17, 2026
+**Effective date:** December 22, 2026
 
 These terms are between you and **Bout Labs, LLC**, Tampa, Florida, United States ("Bout Labs," "we," "us"). They cover Bout Labs websites, including boutlabs.com, and Bout Labs digital software products, including **Wubbler**.
 
@@ -25,17 +25,17 @@ Bout Labs software is licensed, not sold. When you install a product, the instal
 
 Wubbler 1.0 is a monophonic VST3 instrument for riddim, dubstep, and DnB. The [Wubbler page](/projects/wubbler/) states what a purchase includes and which systems it runs on. Audio Units and Logic Pro are not supported in 1.0.
 
-## Purchases, and Paddle as Merchant of Record
+## Purchases, and Stripe as merchant of record
 
-Software checkout linked from this site is provided by **Paddle** as Merchant of Record. Paddle charges your payment method, handles applicable tax, and sends your receipt. That purchase is subject to [Paddle's Checkout Buyer Terms](https://www.paddle.com/legal/checkout-buyer-terms). Bout Labs does not store your payment card number.
+Software checkout linked from this site is provided by **Stripe** with Stripe Managed Payments. Stripe is the merchant of record. Stripe charges your payment method, handles applicable sales tax and VAT, and sends your receipt. Checkout and receipts may show **Sold through Link**. That purchase is subject to the [Sold through Link Terms](https://link.com/terms). Bout Labs does not store your payment card number.
 
-The price is the price shown on the product page at the time you check out, plus any tax Paddle adds. Wubbler is a one-time purchase. It is not a subscription. The price on the product page today is **$19.99 USD**.
+The price is the price shown on the product page at the time you check out, plus any tax Stripe adds. Wubbler is a one-time purchase. It is not a subscription. The price on the product page today is **$29.99 USD**.
 
-A Wubbler purchase includes downloadable macOS and Windows VST3 installers, the 41 factory presets that ship inside the plug-in, the [Quickstart](/projects/wubbler/quickstart/), and help through the [support page](/support/?product=wubbler). Checkout opens with the v1.0 release. Delivery is the download of those installers. The Quickstart stays on this site.
+A Wubbler purchase includes a license key, downloadable macOS and Windows VST3 installers, the 41 factory presets that ship inside the plug-in, the [Quickstart](/projects/wubbler/quickstart/), and help at [support@boutlabs.com](mailto:support@boutlabs.com) or through the [support page](/support/?product=wubbler). After payment, Bout Labs emails the license key and download links. The macOS installer is a signed and notarized universal `.pkg`. The Windows installer is for Windows 10 or 11, 64-bit. The Quickstart stays on this site.
 
 ## Refunds, privacy, and support
 
-Refunds are described in the [Refund Policy](/refunds/). How we handle personal information is in the [Privacy Policy](/privacy/). Questions about these terms, an order, or a product go through the [support page](/support/). We aim to answer within two business days.
+Refunds are described in the [Refund Policy](/refunds/). How we handle personal information is in the [Privacy Policy](/privacy/). Questions about these terms, an order, or a product go to [support@boutlabs.com](mailto:support@boutlabs.com) or through the [support page](/support/). We aim to answer within two business days.
 
 ## Disclaimer
 
@@ -53,7 +53,7 @@ Some places do not allow these limits. There, they apply only as far as the law 
 
 These terms are governed by the laws of the State of Florida, without regard to conflict-of-law rules. Courts located in Tampa, Florida are the venue for a dispute with Bout Labs under these terms, except where a mandatory consumer law lets you bring a claim where you live.
 
-This choice of Florida law governs your relationship with Bout Labs. It does not replace the law that governs your payment transaction with Paddle. That transaction follows Paddle's Checkout Buyer Terms.
+This choice of Florida law governs your relationship with Bout Labs. It does not replace the law that governs your payment transaction with Stripe. That transaction follows the [Sold through Link Terms](https://link.com/terms).
 
 ## Changes
 
@@ -64,4 +64,4 @@ We may update these terms by posting a new version on this page and changing the
 **Bout Labs, LLC**
 Tampa, Florida, United States
 
-[Support](/support/) · [Refunds](/refunds/) · [Privacy](/privacy/)
+[support@boutlabs.com](mailto:support@boutlabs.com) · [Support](/support/) · [Refunds](/refunds/) · [Privacy](/privacy/)
