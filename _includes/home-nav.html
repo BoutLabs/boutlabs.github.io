@@ -1,0 +1,23 @@
+<header class="site-header">
+  <a class="brand" href="/">
+    <img src="/assets/images/bout-labs-logotype.svg" height="28" alt="Bout Labs">
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="homeNav" aria-label="Open menu">Menu</button>
+  <nav id="homeNav" class="site-nav" aria-label="Primary">
+    <a href="#services">Services</a>
+    <a href="/products/">Products</a>
+    <a href="#about">About</a>
+    <a class="nav-cta" href="/contact-us/">Contact</a>
+  </nav>
+</header>
+<script>
+  (function () {
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('homeNav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
