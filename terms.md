@@ -31,7 +31,7 @@ Software checkout linked from this site is provided by **Stripe** with Stripe Ma
 
 The price is the price shown on the product page at the time you check out, plus any tax Stripe adds. Wubbler is a one-time purchase. It is not a subscription. The price on the product page today is **$29.99 USD**.
 
-A Wubbler purchase includes a license key, downloadable macOS and Windows VST3 installers, the 41 factory presets that ship inside the plug-in, the [Quickstart](/projects/wubbler/quickstart/), and help at [support@boutlabs.com](mailto:support@boutlabs.com) or through the [support page](/support/?product=wubbler). After payment, Bout Labs emails the license key and download links. The macOS installer is a signed and notarized universal `.pkg`. The Windows installer is for Windows 10 or 11, 64-bit. The Quickstart stays on this site.
+A Wubbler purchase includes a license key, downloadable macOS and Windows VST3 installers, the 38 factory presets that ship inside the plug-in, the [Quickstart](/projects/wubbler/quickstart/), and help at [support@boutlabs.com](mailto:support@boutlabs.com) or through the [support page](/support/?product=wubbler). After payment, Bout Labs emails the license key and download links. The macOS installer is a signed and notarized universal `.pkg`. The Windows installer is for Windows 10 or 11, 64-bit. The Quickstart stays on this site.
 
 ## Refunds, privacy, and support
 
