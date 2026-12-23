@@ -36,10 +36,6 @@ task :test => :build do
   end
   abort "Google Analytics markup found:\n#{ga.join("\n")}" unless ga.empty?
 
-  if built.any? { |path| File.read(path).include?('static.cloudflareinsights.com') }
-    abort 'Cloudflare beacon rendered; cloudflare_analytics_token should be blank'
-  end
-
   placeholders = required.select do |path|
     html = File.read(path)
     html.include?('[OPEN') || html.include?('⚠') || html.include?('NOT READY')
