@@ -9,6 +9,7 @@ pitch: A parent-facing potty-training resource. Calm, evidence-driven, and free 
 stack: Next.js 16 (App Router) + React 19, Tailwind v4, Cloudflare Workers, Neon Postgres + Drizzle, Stripe Checkout
 role: Built end-to-end at Bout Labs
 status: In active development
+listed: false
 links: []
 ---
 
