@@ -10,12 +10,12 @@
     <div class="project-grid pt-4">
       {%- assign ordered = site.projects | sort: 'order' -%}
       {%- for project in ordered -%}
-        {%- if project.title == 'Wubbler' -%}
+        {%- if project.title == 'Wubbler' and project.listed != false -%}
           {% include project-card.html project=project %}
         {%- endif -%}
       {%- endfor -%}
       {%- for project in ordered -%}
-        {%- unless project.title == 'Wubbler' -%}
+        {%- unless project.title == 'Wubbler' or project.listed == false -%}
           {% include project-card.html project=project %}
         {%- endunless -%}
       {%- endfor -%}
