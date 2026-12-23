@@ -57,7 +57,7 @@ links:
       <li>A license key, emailed after purchase</li>
       <li>A downloadable macOS VST3 installer: a signed and notarized universal <code>.pkg</code> (macOS 11 or newer, Apple Silicon and Intel)</li>
       <li>A downloadable Windows VST3 installer (Windows 10 or 11, 64-bit)</li>
-      <li>41 factory presets, installed with the plug-in</li>
+      <li>38 factory presets, installed with the plug-in</li>
       <li>The <a href="{{ '/projects/wubbler/quickstart/' | relative_url }}">Quickstart</a> guide</li>
       <li>Support at <a href="mailto:support@boutlabs.com">support@boutlabs.com</a> or <a href="{{ '/support/?product=wubbler' | relative_url }}">/support/?product=wubbler</a></li>
     </ul>
@@ -115,6 +115,6 @@ The window has a preset browser and three tabs: **Main**, **Mod Matrix**, and **
 
 ## Factory presets
 
-The plug-in ships with **41** factory presets: Riddim, Dubstep, DnB, Talking, and Growl, eight each, plus Init. They are read-only. Every factory preset except Init labels the four macros the same way &mdash; **M1 Wub**, **M2 Grit**, **M3 Space**, and **M4 Squash** &mdash; and they load at 0%. The wobbles are tempo-synced, so the Quickstart lists a tempo for each category.
+The plug-in ships with **38** factory presets: Init plus 7 Riddim, 8 Dubstep, 8 DnB, 6 Talking, and 8 Growl. They are read-only. Every factory preset except Init labels the four macros the same way &mdash; **M1 Wub**, **M2 Grit**, **M3 Space**, and **M4 Squash** &mdash; and they load at 0%. The wobbles are tempo-synced, so the Quickstart lists a tempo for each category.
 
 Your own presets are `.wubpreset` files, separate from the factory bank. The Quickstart has the folders for macOS and Windows.

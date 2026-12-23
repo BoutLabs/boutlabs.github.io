@@ -59,7 +59,7 @@ code-signed; choose "More info", then "Run anyway".
 
 ## Where presets live
 
-- **Factory presets (41):** inside the plug-in bundle (`Wubbler.vst3/Contents/Resources/presets`).
+- **Factory presets (38):** inside the plug-in bundle (`Wubbler.vst3/Contents/Resources/presets`).
   Read-only. See *Factory presets* below.
 - **Your presets:** `~/Music/Wubbler/Presets` on macOS, `%USERPROFILE%\Music\Wubbler\Presets`
   on Windows. Use **Save As** in the preset browser; files are `.wubpreset`. Save As never
@@ -74,10 +74,10 @@ tempo to the category's tempo — every wobble is tempo-synced:
 
 | Category | Tempo | What's in it |
 |---|---|---|
-| **Riddim** (8) | 145 | sparse square / pulse wubs, comb and notch filters, triplet wobbles, hard clip, heavy squash |
+| **Riddim** (7) | 145 | sparse square / pulse wubs, comb and notch filters, triplet wobbles, hard clip, heavy squash |
 | **Dubstep** (8) | 140 | classic wobbles and modern growls, LFO Curve "yoy" / "wow" shapes, vowel sweeps, wide mids |
 | **DnB** (8) | 174 | reeses (detuned saws, chorus, width, slow filter movement), neuro, a rolling sub, a tech stab |
-| **Talking** (8) | 140 | the Vowel filter driven by LFOs, envelopes, and macros: "yoi", "wow", "ai", "yeah" |
+| **Talking** (6) | 140 | the Vowel filter driven by LFOs, envelopes, and macros: "yoi", "wow", "ai", "yeah" |
 | **Growl** (8) | 150 | wavefolder + Filter FM + squash: aggressive and gritty, with a mono sub |
 | **Init** | — | the plug-in's default patch, a blank canvas |
 
