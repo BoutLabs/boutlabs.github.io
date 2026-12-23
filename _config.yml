@@ -23,8 +23,8 @@ wubbler_payment_link: "https://buy.stripe.com/fZufZgbDN8nfevsfPS0ZW00"
 # Leave blank until the site exists in the Cloudflare dashboard. An empty
 # value outputs no script. www.boutlabs.com is not proxied through Cloudflare,
 # so automatic injection will not run; paste the token here.
-# TODO(jesse): paste the token. Do not put a Google tag back.
-cloudflare_analytics_token: ""
+# Cookie-free Cloudflare Web Analytics. No Google tag goes here.
+cloudflare_analytics_token: "98c31fd310b541a3a630e0befd71069e"
 timezone: America/New_York
 
 # Build settings
