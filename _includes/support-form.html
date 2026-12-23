@@ -5,8 +5,9 @@
   Capsule has no native subject or product field, so on submit the note is rewritten
   to "Product: … / Subject: … / message". CUSTOMFIELD[Product] is sent as well.
   TODO(jesse): create a "Product" list field in Capsule (Account Settings > Custom
-  Fields) with options exactly: HereNotes / Bout Fitness / Booty Babez /
-  Wubbler / Bout Labs consulting or other. A missing field is ignored.
+  Fields) with options exactly: Wubbler / HereNotes / Bout Fitness /
+  County Records Atlas / Tampa Transportation / Bout Labs consulting or other.
+  A missing field is ignored.
   TODO(jesse): confirm what a web-form lead creates in this account, and consider
   a notification for TAG "Support". CAPTCHA is a Capsule-side setting.
 {% endcomment %}
@@ -44,7 +45,8 @@
         <option value="Wubbler" data-product="wubbler">Wubbler</option>
         <option value="HereNotes" data-product="herenotes">HereNotes</option>
         <option value="Bout Fitness" data-product="bout-fitness">Bout Fitness</option>
-        <option value="Booty Babez" data-product="booty-babez">Booty Babez</option>
+        <option value="County Records Atlas" data-product="county-records-atlas">County Records Atlas</option>
+        <option value="Tampa Transportation" data-product="tampa-transportation">Tampa Transportation</option>
         <option value="Bout Labs consulting or other" data-product="other">Bout Labs consulting / other</option>
       </select>
     </div>
@@ -85,7 +87,7 @@
     var form = document.getElementById('supportForm');
     if (!form) return;
 
-    // Preselect the product from ?product=herenotes | bout-fitness | booty-babez | wubbler | other
+    // Preselect the product from ?product=wubbler | herenotes | bout-fitness | county-records-atlas | tampa-transportation | other
     // (lets the app or App Store listing deep-link to /support/?product=herenotes).
     var p = new URLSearchParams(window.location.search).get('product');
     if (p) {
