@@ -3,5 +3,10 @@
   Render nothing until cloudflare_analytics_token is set in _config.yml.
 {% endcomment %}
 {% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}
+{% comment %}
+  www is a DNS-only CNAME to GitHub Pages, so it has no /cdn-cgi/rum of its own.
+  The default cloudflareinsights.com collector 404s; send through the proxied apex.
+{% endcomment %}
+<script>window.__cfBeacon = { send: { to: "https://boutlabs.com/cdn-cgi/rum?" } };</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ site.cloudflare_analytics_token }}"}'></script>
 {% endif %}
