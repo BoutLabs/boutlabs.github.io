@@ -5,7 +5,7 @@
   Capsule has no native subject or product field, so on submit the note is rewritten
   to "Product: … / Subject: … / message". CUSTOMFIELD[Product] is sent as well.
   TODO(jesse): create a "Product" list field in Capsule (Account Settings > Custom
-  Fields) with options exactly: Wubbler / HereNotes / Bout Fitness /
+  Fields) with options exactly: Wubbler / HereNotes / Bout Fitness / Lil Peewee /
   County Records Atlas / Tampa Transportation / Bout Labs consulting or other.
   A missing field is ignored.
   TODO(jesse): confirm what a web-form lead creates in this account, and consider
@@ -45,6 +45,7 @@
         <option value="Wubbler" data-product="wubbler">Wubbler</option>
         <option value="HereNotes" data-product="herenotes">HereNotes</option>
         <option value="Bout Fitness" data-product="bout-fitness">Bout Fitness</option>
+        <option value="Lil Peewee" data-product="lil-peewee">Lil Peewee</option>
         <option value="County Records Atlas" data-product="county-records-atlas">County Records Atlas</option>
         <option value="Tampa Transportation" data-product="tampa-transportation">Tampa Transportation</option>
         <option value="Bout Labs consulting or other" data-product="other">Bout Labs consulting / other</option>
@@ -66,6 +67,10 @@
         For Wubbler, include your DAW and whether you&rsquo;re on macOS or Windows.
         Please don&rsquo;t include passwords or the contents of your notes.
       </div>
+      <p id="lilPeeweeSupportNote" class="form-text" hidden>
+        Lil Peewee support lives on the product site:
+        <a href="https://lilpeewee.com/contact">lilpeewee.com/contact</a>.
+      </p>
     </div>
   </div>
 
@@ -87,13 +92,21 @@
     var form = document.getElementById('supportForm');
     if (!form) return;
 
-    // Preselect the product from ?product=wubbler | herenotes | bout-fitness | county-records-atlas | tampa-transportation | other
+    // Preselect the product from ?product=wubbler | herenotes | bout-fitness | lil-peewee | county-records-atlas | tampa-transportation | other
     // (lets the app or App Store listing deep-link to /support/?product=herenotes).
+    var productSelect = document.getElementById('supportProduct');
+    var lilPeeweeNote = document.getElementById('lilPeeweeSupportNote');
+    function syncLilPeeweeNote() {
+      if (!lilPeeweeNote || !productSelect) return;
+      lilPeeweeNote.hidden = productSelect.value !== 'Lil Peewee';
+    }
     var p = new URLSearchParams(window.location.search).get('product');
     if (p) {
       var opt = form.querySelector('option[data-product="' + p.replace(/[^a-z-]/gi, '') + '"]');
       if (opt) opt.selected = true;
     }
+    syncLilPeeweeNote();
+    if (productSelect) productSelect.addEventListener('change', syncLilPeeweeNote);
 
     var loadedAt = Date.now();
     form.addEventListener('submit', function (event) {

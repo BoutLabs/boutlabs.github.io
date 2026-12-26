@@ -392,6 +392,8 @@ body.site-page textarea:focus-visible {
 .site-page .prose,
 .site-page .blog-post { color: var(--muted); }
 .site-page .lead { font-size: 1.12rem; max-width: 42rem; }
+.site-page .project-visit { margin: 1rem 0 0; }
+.site-page a.btn { text-decoration: none; }
 .site-page p, .site-page li, .site-page dd { line-height: 1.6; }
 .site-page .text-muted,
 .site-page .small,

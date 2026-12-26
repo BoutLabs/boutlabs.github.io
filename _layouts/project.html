@@ -26,6 +26,11 @@ layout: default
         {% if page.pitch %}
         <p class="lead">{{ page.pitch }}</p>
         {% endif %}
+        {% if page.visit_url %}
+        <p class="project-visit">
+          <a class="btn btn-primary btn-lg px-4" href="{{ page.visit_url }}">{{ page.visit_label | default: "Visit site" }}</a>
+        </p>
+        {% endif %}
       </div>
     </div>
   </div>
