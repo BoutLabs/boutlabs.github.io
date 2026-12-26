@@ -4,9 +4,11 @@
 {% endcomment %}
 {% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}
 {% comment %}
-  www is a DNS-only CNAME to GitHub Pages, so it has no /cdn-cgi/rum of its own.
-  The default cloudflareinsights.com collector 404s; send through the proxied apex.
+  No send.to override: the beacon uses its default collector,
+  https://cloudflareinsights.com/cdn-cgi/rum, which accepts cross-origin posts.
+  Do not point it at https://boutlabs.com/cdn-cgi/rum. The apex is a proxied
+  Namecheap URL forward, and its /cdn-cgi/rum answers real beacon posts with 404
+  and no CORS header, so nothing gets recorded (PR #110 broke this).
 {% endcomment %}
-<script>window.__cfBeacon = { send: { to: "https://boutlabs.com/cdn-cgi/rum?" } };</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ site.cloudflare_analytics_token }}"}'></script>
 {% endif %}
